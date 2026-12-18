@@ -1,0 +1,80 @@
+
+/* General Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f8fb;
+}
+
+/* Header */
+header {
+    background-color: #0077b6;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* Home Section */
+.home {
+    background-color: #caf0f8;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.home h2 {
+    color: #0077b6;
+    font-size: 35px;
+}
+
+button {
+    background-color: #0077b6;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Other Sections */
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+h2 {
+    color: #0077b6;
+}
+
+/* Services */
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+    display: inline-block;
+    min-width: 180px;
+}
+
+/* Footer */
+footer {
+    background-color: #0077b6;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
